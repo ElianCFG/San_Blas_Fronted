@@ -1,0 +1,62 @@
+name: Bug Report
+description: Report a bug or unexpected behavior so we can fix it.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing issues before opening a new one, and include one bug per report.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe what you expected to happen and what actually happened.
+      placeholder: Expected X, but Y happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide clear, numbered steps starting from a known state.
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+        - Always
+        - Sometimes
+        - Only once
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include OS, browser/app version, or deployment target.
+      placeholder: e.g., macOS 15, Chrome 130, v1.4.2
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots, or context
+      description: Paste relevant error messages, request IDs, or links to screenshots/recordings.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-submission checklist
+      options:
+        - label: I searched existing issues to confirm this is not a duplicate.
+          required: true
